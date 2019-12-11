@@ -40,4 +40,5 @@ Feel free to contact us via the help center if you have any questions.
 
 
 Sincerely,
-The Webull Team```
+The Webull Team
+```
