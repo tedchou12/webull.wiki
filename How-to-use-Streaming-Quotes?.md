@@ -33,9 +33,9 @@ webull = webull()
 #(paper trade orders do not update via the websockets, they are polled ever 30 or 60 seconds in the app)
 
 if not webull.access_token is None and len(webull.access_token) > 1:
-    conn.connect(webull.did, access_token=webull.access_token)
+    conn.connect(webull._did, access_token=webull.access_token)
 else:
-    conn.connect(webull.did)
+    conn.connect(webull._did)
 ```	
 
 Step 4: Subscribe to the ticker ids that you need
