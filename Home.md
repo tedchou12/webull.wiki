@@ -9,7 +9,12 @@ The endpoints do become updated from time to time, so some endpoints do break if
 
 # How can I support the project?
 You can always help by contributing to the project directly with PR. Make sure that you don't upload your account credentials accidentally.
+
 https://github.com/tedchou12/webull/wiki/For-Developers-Contributors
+
+or if you like the project and would like me to devote my time to it, you can support me here directly:
+
+[<img src="https://miro.medium.com/max/1476/1*KGh1GBqI9R0TfSsSPHGpNg.png" width="200px">](https://www.buymeacoffee.com/tedchou12)
 
 # Usage
 How to use this package.
