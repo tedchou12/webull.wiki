@@ -16,6 +16,8 @@ or if you like the project and would like me to devote my time to it, you can su
 
 [<img src="https://miro.medium.com/max/1476/1*KGh1GBqI9R0TfSsSPHGpNg.png" width="200px">](https://www.buymeacoffee.com/tedchou12)
 
+Thank you!
+
 # Usage
 How to use this package.
 
