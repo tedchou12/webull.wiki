@@ -2,6 +2,15 @@
 APIs for webull, you are free to use, but code not extensively checked and Webull may update the APIs or the endpoints at any time.
 https://www.webull.com/
 
+# How do you find the APIs? Are they official?
+Since the APIs are not officially supported by Webull, so they are not public. However, if you are interested to explore for new APIs or if they APIs in the code doesn't have what you want, you can always look for those yourself. The simplest way to look for them is to open the "Inspector" in your browser (Chrome, IE or any other) and search for the POST, GET requests that outputs the desirable information. However, since some information may be processed by the javascript on your client side, is not always easy to look for what you want.
+
+The endpoints do become updated from time to time, so some endpoints do break if Webull decides to change something on their server. I used most of the endpoints myself, so if major changes do come through, I will make sure they work adequately.
+
+# How can I support the project?
+You can always help by contributing to the project directly with PR. Make sure that you don't upload your account credentials accidentally.
+https://github.com/tedchou12/webull/wiki/For-Developers-Contributors
+
 # Usage
 How to use this package.
 
