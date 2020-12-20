@@ -43,4 +43,4 @@ conn.run_blocking_loop() #never returns till script crashes or exits
 ```
 
 This way, when you upload your push to the repository, you will not upload your credentials by accident.
-In addition, you can also use .gitignore and save the credentials there.
+In addition, you can also use `.gitignore` and save the credentials there.
