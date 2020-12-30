@@ -1,5 +1,12 @@
 Webull just announced that they released Options yesterday.
 
+```
+option_chain = wb.get_options(stock='AAPL')
+option_quote = wb.get_option_quote(stock='AAPL', optionId='1017921255')
+result = wb.place_order_option(optionId='1017921255', lmtPrice='1', action='BUY', orderType='LMT', enforce='GTC', quant=1)
+print(result)
+```
+
 
 ```
 Dear user,
