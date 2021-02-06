@@ -14,6 +14,7 @@ wb.get_mfa(webull_email) #mobile number should be okay as well.
 wb.get_security(webull_email) #get your security question.
 ```
 You will then obtain the MFA code (6 digits) through Email or SMS.
+
 You will get an output like this: `[{'questionId': '1001', 'questionName': "What's your birth month and day?"}]`
 
 Now use that code to login:
