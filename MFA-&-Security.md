@@ -4,6 +4,10 @@ If you are getting the error below:
 
 ```{'success': False, 'msg': 'deviceId=null'}```
 
+or 
+
+```{'msg': 'System error.', 'traceId': 'XXXXXXXXXXXXXXXXXXXXXXXXX', 'code': 'system.error'}```
+
 That might be because Webull has made MFA mandatory after 2020/05/27.
 
 And they added Security Question in 2021/02/06.
