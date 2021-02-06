@@ -1,1 +1,1 @@
-Redirected to ___
+Redirected to [MFA & Security](https://github.com/tedchou12/webull/wiki/MFA-&-Security) since 2021/02/06
