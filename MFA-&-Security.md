@@ -1,18 +1,23 @@
+Updated: 2021/02/06
+
 If you are getting the error below:
 
 ```{'success': False, 'msg': 'deviceId=null'}```
 
 That might be because Webull has made MFA mandatory after 2020/05/27.
+And they added Security Question in 2021/02/06.
 
 In order to accomplish the MFA challenge, you will need to obtain the mfa first:
 ```
 wb.get_mfa(webull_email) #mobile number should be okay as well.
+wb.get_security(webull_email) #get your security question.
 ```
 You will then obtain the MFA code (6 digits) through Email or SMS.
+You will get an output like this: `[{'questionId': '1001', 'questionName': "What's your birth month and day?"}]`
 
 Now use that code to login:
 ```
-data = wb.login(webull_email, webull_pass, 'Any Name You Like', '123456') # 6 digit here.
+data = wb.login(webull_email, webull_pass, 'Any Name You Like', '123456', '1001', 'XXXX') # 6 digits MFA, Security Question ID, Question Answer.
 ```
 `Any Name You Like` can be anything, it will show up under listed devices in your Webull Two Factor Auth in the app.
 
