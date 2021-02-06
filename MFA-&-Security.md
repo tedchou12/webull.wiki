@@ -5,6 +5,7 @@ If you are getting the error below:
 ```{'success': False, 'msg': 'deviceId=null'}```
 
 That might be because Webull has made MFA mandatory after 2020/05/27.
+
 And they added Security Question in 2021/02/06.
 
 In order to accomplish the MFA challenge, you will need to obtain the mfa first:
