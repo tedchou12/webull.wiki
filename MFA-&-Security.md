@@ -17,7 +17,7 @@ You will then obtain the MFA code (6 digits) through Email or SMS.
 
 You will get an output like this: `[{'questionId': '1001', 'questionName': "What's your birth month and day?"}]`
 
-Now use that code to login:
+Now use that information to login:
 ```
 data = wb.login(webull_email, webull_pass, 'Any Name You Like', '123456', '1001', 'XXXX') # 6 digits MFA, Security Question ID, Question Answer.
 ```
