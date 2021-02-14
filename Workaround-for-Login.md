@@ -1,4 +1,4 @@
-If you cannot login, there is one way to work around the login issue by directly getting the token:
+I have noticed that Webull is making the security a lot more difficult with the Security Question added lately (2021 Jan) in addition to the original MFA requirement. If you cannot login, there is one way to work around the login issue by directly getting the token:
 
 1. Open Chrome in Incognito mode, open "Inspector", go to "Network"
 2. You can find your Access Token and Refresh Token like the screenshot below:
