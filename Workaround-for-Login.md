@@ -36,3 +36,7 @@ file.close()
 # your code here;
 ```
 
+****Since my Email and Skype is flooding in with Login requests, I would very much like to help everyone, but this is taking more time than I hope to allocate. If you would like special support, feel free to contact me, but please do appreciate my time through here:
+[<img src="https://miro.medium.com/max/1476/1*KGh1GBqI9R0TfSsSPHGpNg.png" width="200px">](https://www.buymeacoffee.com/tedchou12)
+
+Thank you.
