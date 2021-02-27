@@ -9,10 +9,10 @@ The endpoints do become updated from time to time, so some endpoints do break if
 
 # How can I support the project?
 
-## For Those who truly Like the Project
+## For Those who truly Like the Project ☕️
 [How can I support the project?](https://github.com/tedchou12/webull/wiki/How-can-I-support-the-project%3F)
 
-## For Others Who Have the Skills
+## For Others Who Have the Skills 👨‍🎓
 [For Developers Contributors](https://github.com/tedchou12/webull/wiki/For-Developers-Contributors)
 
 # Usage
