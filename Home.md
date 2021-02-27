@@ -8,15 +8,12 @@ Since the APIs are not officially supported by Webull, so they are not public. H
 The endpoints do become updated from time to time, so some endpoints do break if Webull decides to change something on their server. I used most of the endpoints myself, so if major changes do come through, I will make sure they work adequately.
 
 # How can I support the project?
-You can always help by contributing to the project directly with PR. Make sure that you don't upload your account credentials accidentally.
 
-https://github.com/tedchou12/webull/wiki/For-Developers-Contributors
+## For Those who truly Like the Project
+[How can I support the project?](https://github.com/tedchou12/webull/wiki/How-can-I-support-the-project%3F)
 
-or if you like the project and would like me to devote my time to it, you can support me here directly:
-
-[<img src="https://miro.medium.com/max/1476/1*KGh1GBqI9R0TfSsSPHGpNg.png" width="200px">](https://www.buymeacoffee.com/tedchou12)
-
-Thank you!
+## For Others Who Have the Skills
+[For Developers Contributors](https://github.com/tedchou12/webull/wiki/For-Developers-Contributors)
 
 # Usage
 How to use this package.
