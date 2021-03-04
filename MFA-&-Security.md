@@ -1,4 +1,4 @@
-Updated: 2021/02/06
+Updated: 2021/03/04
 
 If you are getting the error below:
 
@@ -29,5 +29,4 @@ data = wb.login(webull_email, webull_pass, 'Any Name You Like', '123456', '1001'
 
 Once you have completed the MFA login, you should be able to login without MFA codes after that.
 But it is strongly recommended that you use the `refreshToken` to update your `accessToken` by calling the `wb.refresh_login()` function when you are about to run the script and record the `refreshToken` and the `accessToken` again so you won't have to face the challenge every time.
-
 
