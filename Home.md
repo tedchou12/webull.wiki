@@ -18,10 +18,12 @@ The endpoints do become updated from time to time, so some endpoints do break if
 # Usage
 How to use this package.
 
-How to login and get account details
+How to login and get account details (for more info see [MFA & Security](https://github.com/tedchou12/webull/wiki/MFA-&-Security))
 ```
 webull = webull()
-webull.login('test@test.com', 'pa$$w0rd')
+webull.get_mfa('test@test.com')
+webull.get_security('test@test.com')
+webull.login('test@test.com', 'pa$$w0rd' , 'AnythingYouWant', 'mfa code', 'Security Question ID', 'Security Question Answer')
 webull.get_account_id()
 webull.get_trade_token('123456')
 print(webull.get_account())
@@ -30,7 +32,9 @@ print(webull.get_account())
 How to order stock
 ```
 webull = webull()
-webull.login('test@test.com', 'pa$$w0rd')
+webull.get_mfa('test@test.com')
+webull.get_security('test@test.com')
+webull.login('test@test.com', 'pa$$w0rd' , 'AnythingYouWant', 'mfa code', 'Security Question ID', 'Security Question Answer')
 webull.get_account_id()
 webull.get_trade_token('123456')
 webull.place_order('NDAQ', 90.0, 2) //stock_ticker_symbol, price, quantity
@@ -39,7 +43,9 @@ webull.place_order('NDAQ', 90.0, 2) //stock_ticker_symbol, price, quantity
 How to check standing orders
 ```
 webull = webull()
-webull.login('test@test.com', 'pa$$w0rd')
+webull.get_mfa('test@test.com')
+webull.get_security('test@test.com')
+webull.login('test@test.com', 'pa$$w0rd' , 'AnythingYouWant', 'mfa code', 'Security Question ID', 'Security Question Answer')
 webull.get_account_id()
 webull.get_trade_token('123456')
 orders = webull.get_current_orders()
@@ -50,7 +56,9 @@ for order in orders :
 How to cancel standing orders
 ```
 webull = webull()
-webull.login('test@test.com', 'pa$$w0rd')
+webull.get_mfa('test@test.com')
+webull.get_security('test@test.com')
+webull.login('test@test.com', 'pa$$w0rd' , 'AnythingYouWant', 'mfa code', 'Security Question ID', 'Security Question Answer')
 webull.get_account_id()
 webull.get_trade_token('123456')
 orders = webull.get_current_orders()
