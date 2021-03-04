@@ -20,6 +20,7 @@ wb.get_security(webull_email) #get your security question.
 You will then obtain the MFA code (6 digits) through Email or SMS.
 
 You will get an output like this: `[{'questionId': '1001', 'questionName': "What's your birth month and day?"}]`
+
 If needed you can request a different security question using:
 
 ```
