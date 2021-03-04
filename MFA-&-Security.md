@@ -16,11 +16,15 @@ In order to accomplish the MFA challenge, you will need to obtain the mfa first:
 ```
 wb.get_mfa(webull_email) #mobile number should be okay as well.
 wb.get_security(webull_email) #get your security question.
-wb.next_security(webull_email) #This can be used to request an alternate security question
 ```
 You will then obtain the MFA code (6 digits) through Email or SMS.
 
 You will get an output like this: `[{'questionId': '1001', 'questionName': "What's your birth month and day?"}]`
+If needed you can request a different security question using:
+
+```
+wb.next_security(webull_email) #This can be used to request an alternate security question
+```
 
 Now use that information to login:
 ```
