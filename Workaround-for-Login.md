@@ -33,6 +33,9 @@ file = open('webull_credentials.json', 'w')
 json.dump(credential_data, file)
 file.close()
 
+# important to get the account_id
+wb.get_account_id()
+
 # your code here;
 ```
 
