@@ -2,7 +2,7 @@ Reference Page last updated: 18/03/2021
 
 This reference page provided, to help make it easier to find and filter the Json Response data your looking for:
 
-# **wb.login Response Headers**
+# **wb.login() Response Headers**
 | Webull Identifier               | Necessary Response Header |
 |---------------------------------|---------------------------|
 | PlaceHolder                     | data coming soon          |
