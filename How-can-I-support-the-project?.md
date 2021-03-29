@@ -11,5 +11,8 @@ Yes, please do buy me a coffee only if you like the project and you have the ext
 **Credits to Supporters　❤️　**
 * [dan zhang](https://github.com/webulldev)
 * Paul Curtis Green
+* Someone
+* Lian
+* Patrick
 
 Thank you!
