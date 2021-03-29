@@ -2,7 +2,7 @@ If you like the project and would like me to devote my time to it, you can suppo
 
 [<img src="https://miro.medium.com/max/1476/1*KGh1GBqI9R0TfSsSPHGpNg.png" width="200px">](https://www.buymeacoffee.com/tedchou12)
 
-There are many who mentioned to me about liking the project, but there has been none who has yet to appreciate it with real contribution so far. I do enjoying making this package and enriching the financial and algotrading community; however, I do work on weekdays and have to utilize my time in the weekends or spending free time during my weekdays to update the package as well as answering questions. I am sure many of you have gotten the help needed through Email/Skype or other ways.
+There are many who mentioned to me about liking the project, thank you so much for the kudos. I do enjoying making this package and enriching the financial and algotrading community; however, I do work on weekdays and have to utilize my time in the weekends or spending free time during my weekdays to update the package as well as answering questions. I am sure many of you have gotten the help needed through Email/Skype or other ways.
 
 I am not desperately in financially need or living solely on this project, but your contribution will definitely encourage me to keep this going and let me know that the time I had spent on this project is truly valuable to someone else.
 
