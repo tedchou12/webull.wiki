@@ -14,5 +14,7 @@ Yes, please do buy me a coffee only if you like the project and you have the ext
 * Someone
 * Lian
 * Patrick
+* vrmn
+* Matthew McCurley
 
 Thank you!
