@@ -32,8 +32,8 @@ webull = webull()
 #you can log into to webull (as shown in examples above) and pass the access token to the connect call 
 #(paper trade orders do not update via the websockets, they are polled ever 30 or 60 seconds in the app)
 
-if not webull.access_token is None and len(webull.access_token) > 1:
-    conn.connect(webull._did, access_token=webull.access_token)
+if not webull._access_token is None and len(webull._access_token) > 1:
+    conn.connect(webull._did, access_token=webull._access_token)
 else:
     conn.connect(webull._did)
 ```	
