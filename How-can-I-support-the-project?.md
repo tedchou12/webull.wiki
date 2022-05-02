@@ -16,5 +16,7 @@ Yes, please do buy me a coffee only if you like the project and you have the ext
 * Patrick
 * vrmn
 * Matthew McCurley
+* dosemwengie
+* Yashwant
 
 Thank you!
