@@ -18,5 +18,7 @@ Yes, please do buy me a coffee only if you like the project and you have the ext
 * Matthew McCurley
 * dosemwengie
 * Yashwant
+* George Marti
+* nchantu
 
 Thank you!
