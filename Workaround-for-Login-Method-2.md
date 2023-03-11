@@ -28,3 +28,6 @@ wb = webull()
 wb._set_did("whatever the did is should be tons of random letters an numbers but should be in hex")
 ```
 This will generate a did file and save it in your project.
+
+
+You do not need to use the "access token" things. I repeat, COMPLETELY IGNORE METHOD 1!!!
