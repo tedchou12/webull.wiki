@@ -1,4 +1,6 @@
-This is the updated version for the image verification workaround.
+This is the updated version for the image verification workaround. 
+
+### **WHEN USING THIS METHOD, IGNORE METHOD 1**
 
 1. Visit https://app.webull.com/.
 2. Open Chrome in Incognito mode, open "Inspector", go to "Network"
