@@ -3,8 +3,10 @@ This is the updated version for the image verification workaround.
 **WHEN USING THIS METHOD, IGNORE METHOD 1**
 
 1. Visit https://app.webull.com/.
-2. Open Chrome in Incognito mode, open "Inspector", go to "Network"
-3. You can find your Access Token and Refresh Token in any of the packages. Just click on one and look for this:
+2. Click on the "trade" tab in the top menu. It should open up a new page.
+3. Login from this new page. You should see an image verification and may need to verify with a phone number.
+4. Open "Inspector", go to "Network". You should refresh the page once you are done logging in.
+5. You can find your Access Token and Refresh Token in any of the network packages. Just click on one and look for this:
 
 ![image](https://user-images.githubusercontent.com/55333717/210158585-88932ab4-45f6-4bbe-af57-aeec91dd008e.png)
 
