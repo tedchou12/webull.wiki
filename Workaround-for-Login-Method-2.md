@@ -6,3 +6,23 @@ This is the updated version for the image verification workaround.
 
 ![image](https://user-images.githubusercontent.com/55333717/210158585-88932ab4-45f6-4bbe-af57-aeec91dd008e.png)
 
+To manually set the did every time, you can do this:
+
+```
+wb = webull()
+
+wb._did = "whatever the did is should be tons of random letters an numbers but should be in hex"
+
+wb.login(email, pw)
+
+wb.get_trade_token(code)
+```
+
+After this, you should be able to access your account via this API. If you would like to manually set your did, you can run this:
+
+```
+wb = webull()
+
+wb._set_did("whatever the did is should be tons of random letters an numbers but should be in hex")
+```
+This will generate a did file and save it in your project.
