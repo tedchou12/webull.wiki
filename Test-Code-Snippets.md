@@ -1,7 +1,9 @@
-Here i Will provide usage examples for various testing when working with the api.  
+Here I will provide usage examples for testing when working with the API.
+
 Last Updated: 2021/03/04
 
-Login 2fa Test Snippet for verifying successful 2fa login:
+### Login 2fa
+Test Snippet for verifying successful 2fa login
 ```
 from webull import webull
 
