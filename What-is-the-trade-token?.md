@@ -1,4 +1,3 @@
-The Trade Token is the 6-digits that you are required to set on your webull app when you trade.
-webull.get_trade_token('123456')
+The Trade Token (also known as your [Trading Password](https://www.webull.com/help/faq/382-What-is-my-trading-password-on-the-Webull-desktop)) is the 6-digit code or "password" that you are required to enter on your webull app when you trade. You might primarily use biometric authentication (fingerprints) on the mobile app, but you should still have created a 6-digit Trading Password at some point.
 
-I believe you could use fingerprint to authenticate as well, but you should have entered a 6 pin digits at some point.
+`webull.get_trade_token('123456')`
