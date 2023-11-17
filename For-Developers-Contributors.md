@@ -1,6 +1,6 @@
-Firstly, thank you for the contributions! Sorry that it takes some time to review or merge the codes because I am running this as my hobby.
+Firstly, thank you for your contributions! Sorry that it takes some time to review or merge the codes because I am running this as my hobby.
 
-For the developers/contributors, be careful not to upload your username, password, tokens or pins onto the repository, since this is public. I recommend to have a separate file outside the webull folder that look something like this:
+For the developers/contributors, be careful not to upload sensitive information (your username, password, tokens, pins, etc) to this public repository. I recommend that you have a separate file outside of the Webull folder that looks something like this:
 
 ```
 from webull.webull import webull
