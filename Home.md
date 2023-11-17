@@ -12,11 +12,11 @@ The APIs used by this project were found by exploring addresses used by the Webu
 
 # How can I support the project?
 
-## For Those who truly Like the Project ☕️
-[How can I support the project?](https://github.com/tedchou12/webull/wiki/How-can-I-support-the-project%3F)
+## For Those Who Have The Skills 👨‍🎓
+[Developer Contributions](https://github.com/tedchou12/webull/wiki/For-Developers-Contributors)
 
-## For Others Who Have the Skills 👨‍🎓
-[For Developers Contributors](https://github.com/tedchou12/webull/wiki/For-Developers-Contributors)
+## For Those Who Truly Like The Project ☕️
+[How can I support the project?](https://github.com/tedchou12/webull/wiki/How-can-I-support-the-project%3F)
 
 # Usage
 How to use this package.
